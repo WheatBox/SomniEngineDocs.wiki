@@ -12,7 +12,11 @@ TODO
 
 | 预处理命令 | 介绍 |
 |---|---|
-| `#include "<filename>"` | 包含源文件 |
+| `#include "<filename>"` | 包含源文件，仅可使用 ""，暂不支持 <> |
+| `#region_push` | 将当前区域设定入栈 |
+| `#region_pop` | 出栈并设定当前区域设定 |
+| `#pragma once` | 避免该文件被多次包含 |
+| `#pragma scoped` | 该文件在包含结束后，区域设定切换回到包含前的状态，<br>具体实现方式为`#pragma scoped`一行替换为`#region_push`，并在此次包含的结尾追加`#region_pop` |
 
 ## 区域
 
