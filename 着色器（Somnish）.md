@@ -12,7 +12,7 @@ TODO
 
 | 预处理命令 | 介绍 |
 |---|---|
-| `#include "<filename>"` | 包含源文件，可填写虚拟路径、相对路径，<br>若填写相对路径且相对路径下无对应文件，则会到 `ENGINE> shaders/common/` 处进一步查找 |
+| `#include "<filename>"` | 包含源文件，可填写 虚拟路径 或 相对路径，<br>若填写相对路径且相对路径下无对应文件，则会到 `ENGINE> shaders/common/` 处进一步查找 |
 | `#region_push` | 将当前区域设定入栈 |
 | `#region_pop` | 设定并出栈区域设定 |
 | `#pragma once` | 避免该文件被多次包含 |
